@@ -1,0 +1,45 @@
+# Game files must never be committed or redistributed
+*.apk
+*.xapk
+*.apks
+*.apkm
+*.ipa
+*.pack
+*.list
+*.keystore
+work/
+output/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Third-party source (cloned separately)
+vendor/
+
+# Logs
+*.log
+logs/
+
+# Android SDK tools (downloaded locally)
+tools/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Mods folder (user data)
+mods/
+
+# Release builds
+release/
